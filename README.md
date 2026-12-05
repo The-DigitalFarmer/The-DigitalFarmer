@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/yerson.svg" alt="Yerson Cabrera" width="360">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&color=34D399&center=true&vCenter=true&width=360&height=55&lines=Yerson+Cabrera" alt="Yerson Cabrera" />
 </p>
 
 ---
