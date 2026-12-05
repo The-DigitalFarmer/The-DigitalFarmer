@@ -1,11 +1,6 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=30&amp;color=34D399&amp;background=00000000&amp;lines=Yerson+Cabrera" alt="Yerson Cabrera" />
-</p>
-
-<p align="center">
-  <em>Self-taught Still learning</em><br />
-  I enjoy learning about any topic that sounds interesting. MMA fan 👊
-</p>
+<h1 align="center" style="color: #34D399; font-family: monospace;">
+  Yerson Cabrera
+</h1>
 
 ---
 
