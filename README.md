@@ -1,6 +1,6 @@
-<h1 align="center" style="color: #34D399; font-family: monospace;">
-  Yerson Cabrera
-</h1>
+<p align="center">
+  <img src="./assets/yerson.svg" alt="Yerson Cabrera" width="360">
+</p>
 
 ---
 
