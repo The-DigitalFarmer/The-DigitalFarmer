@@ -1,15 +1,11 @@
-<p align="center">
-  <img src="./assets/yerson.svg" width="360" alt="Yerson Cabrera">
-</p>
+Hey! I'm **[@renegade](https://twitter.com/renegade) (Yerson Cabrera)**. 👋
 
----
+I'm a software developer from Perú. 🇵🇪
 
+I'm normally doing things around Python, APIs, AI, and friends.
 
-### Tech DNA
+You can find me on:
 
-```
-Backend       Python · FastAPI
-AI Tooling    MCP Servers · Claude Code · Cursor
-Architecture  Clean · Hexagonal · Screaming · SOLID
-Terminal      Shell
-```
+* [X / Twitter as @renegade](https://x.com/renegade)
+* [GitHub as @The-DigitalFarmer (you are here)](https://github.com/The-DigitalFarmer)
+* [LinkedIn](https://linkedin.com/in/yerson-cabrera-88439b401)
