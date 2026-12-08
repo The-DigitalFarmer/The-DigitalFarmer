@@ -1,7 +1,5 @@
 Hey! I'm **[@Yerson Cabrera](https://yerson-profile.vercel.app/)**. 👋
 
-I'm a software developer from Peru. 🇵🇪
-
 I'm normally doing things around Python, APIs, AI, and friends.
 
 You can find me on:
